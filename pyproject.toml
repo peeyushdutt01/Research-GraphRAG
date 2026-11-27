@@ -1,0 +1,28 @@
+[project]
+name = "research-paper-graphrag"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "peeyushdutt01", email = "peeyushdutt01@gmail.com" }
+]
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "docling>=2.153.0",
+    "gliner2[local]>=2.2.0",
+    "google-genai>=3.6.1",
+    "neo4j>=6.4.1",
+    "rapidfuzz>=3.14.6",
+    "sentence-transformers>=6.3.0",
+]
+
+[tool.uv.sources]
+torch = [{ index = "pytorch-cpu" }]
+torchvision = [{ index = "pytorch-cpu" }]
+
+[project.scripts]
+research-paper-graphrag = "research_paper_graphrag:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"

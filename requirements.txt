@@ -1,0 +1,6 @@
+docling
+gliner2[local]
+sentence-transformers
+google-genai
+rapidfuzz
+neo4j
